@@ -1,4 +1,4 @@
-# Ruled Chess
+# Chessless Chess
 
 Xadrez no navegador com Modo Clássico e Modo Livre. Jogue contra um bot (250, 600 ou 1000 elo) ou com um amigo no mesmo celular.
 
